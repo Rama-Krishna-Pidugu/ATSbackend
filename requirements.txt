@@ -44,5 +44,5 @@ tokenizers==0.21.1
 torch==2.7.0
 transformers==4.51.3
 typing_extensions==4.13.2
-urllib3==2.4.0
+urllib3==2.8.0
 uvicorn==0.24.0
